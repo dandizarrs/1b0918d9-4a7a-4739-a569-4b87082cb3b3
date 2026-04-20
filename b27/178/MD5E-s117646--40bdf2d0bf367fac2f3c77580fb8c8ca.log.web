@@ -1,0 +1,12 @@
+1776722715s 1 https://dandiarchive.s3.amazonaws.com/zarr/1b0918d9-4a7a-4739-a569-4b87082cb3b3/processing/plane-0/demixed/timestamps/0?versionId=Xy9V8cVwnQ6RQtQofBI01wC2VeW5Vg3z
+1776722715s 1 https://api.dandiarchive.org/api/zarr/1b0918d9-4a7a-4739-a569-4b87082cb3b3/files?prefix=processing%2Fplane-0%2Fdemixed%2Ftimestamps%2F0&download=true
+1776722715s 1 https://dandiarchive.s3.amazonaws.com/zarr/1b0918d9-4a7a-4739-a569-4b87082cb3b3/processing/plane-0/dff/timestamps/0?versionId=MIP6Jiq5NtI81c3PQrdUMTOfph.TuQBP
+1776722715s 1 https://api.dandiarchive.org/api/zarr/1b0918d9-4a7a-4739-a569-4b87082cb3b3/files?prefix=processing%2Fplane-0%2Fdff%2Ftimestamps%2F0&download=true
+1776722718s 1 https://dandiarchive.s3.amazonaws.com/zarr/1b0918d9-4a7a-4739-a569-4b87082cb3b3/processing/plane-0/events/timestamps/0?versionId=ekl3qZlXN62HNR1OqfiQ9GgCFQJ43uKd
+1776722718s 1 https://api.dandiarchive.org/api/zarr/1b0918d9-4a7a-4739-a569-4b87082cb3b3/files?prefix=processing%2Fplane-0%2Fevents%2Ftimestamps%2F0&download=true
+1776722718s 1 https://dandiarchive.s3.amazonaws.com/zarr/1b0918d9-4a7a-4739-a569-4b87082cb3b3/processing/plane-0/neuropil_corrected/timestamps/0?versionId=F1QxpK1BPVycmIRHFOIFdERSlzHTDjMX
+1776722718s 1 https://api.dandiarchive.org/api/zarr/1b0918d9-4a7a-4739-a569-4b87082cb3b3/files?prefix=processing%2Fplane-0%2Fneuropil_corrected%2Ftimestamps%2F0&download=true
+1776722719s 1 https://dandiarchive.s3.amazonaws.com/zarr/1b0918d9-4a7a-4739-a569-4b87082cb3b3/processing/plane-0/neuropil_fluorescence/timestamps/0?versionId=fd01vbOwcjoEXIA4CSIPnYk_CPfQQ6Dy
+1776722719s 1 https://api.dandiarchive.org/api/zarr/1b0918d9-4a7a-4739-a569-4b87082cb3b3/files?prefix=processing%2Fplane-0%2Fneuropil_fluorescence%2Ftimestamps%2F0&download=true
+1776722719s 1 https://dandiarchive.s3.amazonaws.com/zarr/1b0918d9-4a7a-4739-a569-4b87082cb3b3/processing/plane-0/raw/timestamps/0?versionId=hi5_zfd_lU0ut9CTCuPh9dt_.YtW23hw
+1776722719s 1 https://api.dandiarchive.org/api/zarr/1b0918d9-4a7a-4739-a569-4b87082cb3b3/files?prefix=processing%2Fplane-0%2Fraw%2Ftimestamps%2F0&download=true
